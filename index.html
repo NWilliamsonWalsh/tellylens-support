@@ -2,111 +2,77 @@
 <html lang="en-GB">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TellyLens support</title>
-
-<style>
-:root { color-scheme: dark; --mint:#81f4d1; --line:#ffffff26; --mute:#bdcad7; }
-* { box-sizing:border-box }
-body { background:radial-gradient(ellipse at 80% 10%,#1a3546,transparent 55%), #080e18; color:#f6f9fe; margin:0; min-height:100vh; font: 17px/1.55 -apple-system,BlinkMacSystemFont,system-ui,sans-serif; }
-header,main,footer { width:min(90%,1320px); margin:auto }
-header,footer,nav,.brand { display:flex; align-items:center; justify-content:space-between; gap:clamp(14px,2.5vw,38px) }
-header { padding:24px 0 }
-.brand { font-weight:740; font-size:1.42rem; letter-spacing:-.04em; gap:10px }
-a { color:inherit; text-decoration:none }
-a:hover,a[aria-current] { color:var(--mint) }
-nav { font-weight:540; font-size:1rem }
-nav a { padding:12px 0 }
-.hero { display:grid; align-items:center; grid-template-columns: 38% 59%; gap:3%; padding:clamp(42px,6vw,94px) 0 }
-.intro { max-width:29rem; padding-bottom:50px }
-.tag { font-size:.8rem; letter-spacing:.14em; text-transform:uppercase; font-weight:680; color:var(--mint); margin-bottom:22px }
-h1,h2,p,figure { margin:0 }
-h1 { font-size:clamp(2.9rem,6.3vw,6rem); letter-spacing:-.061em; line-height:1.01; font-weight:740; margin-bottom:24px }
-em { color:var(--mint); font-style:normal }
-p { color:var(--mute) }
-.intro p:last-child { font-size:clamp(1.1rem,1.5vw,1.3rem); max-width:37ch }
-fieldset { position:relative; min-width:0; padding:0; margin:0; border:0; display:flex; flex-wrap:wrap; justify-content:center; align-items:center; }
-legend, input { position:absolute; height:1px; width:1px; clip-path:inset(50%); overflow:hidden }
-label { padding:10px clamp(12px,1.4vw,22px); font-size:1rem; font-weight:540; border-radius:50px; color:var(--mute); cursor:pointer }
-label:hover { color:white; background:#ffffff15 }
-input:checked + label { background:var(--mint); color:#052324; font-weight:670 }
-input:focus-visible + label, :focus-visible { outline:3px solid white; outline-offset:3px }
-figure { width:100%; order:-1; display:none }
-#multi:checked ~ .multi,#mix:checked ~ .mix,#palace:checked ~ .palace,#aurora:checked ~ .aurora { display:block }
-figure img { display:block; width:100%; aspect-ratio:1.69; object-fit:cover; border-radius:24px; box-shadow:0 26px 80px #0005; border:1px solid #ffffff2b }
-figcaption { text-align:center; font-size:.95rem; color:#d2dae5; padding:17px 0; text-wrap:balance }
-.features { display:grid; grid-template-columns:repeat(3,1fr); gap:5%; padding:42px 0 48px; border-top:1px solid var(--line) }
-h2 { font-size:1.44rem; letter-spacing:-.025em; margin-bottom:10px; line-height:1.25 }
-aside { max-width:94ch; font-size:.91rem; color:#a3b2c5 }
-footer { margin-top:34px; border-top:1px solid var(--line); padding:26px 0 36px }
-.help { max-width:760px; padding:56px 0 28px }
-.help h1 { font-size:clamp(2.6rem,6vw,4rem); margin:0 0 34px }
-details { border-top:1px solid var(--line); padding:2px 0 }
-summary { font-weight:630; cursor:pointer; font-size:1.16rem; padding:18px 0 }
-summary::marker { color:var(--mint) }
-details p { padding:0 0 20px }
-.contact { margin-top:28px; padding:26px; background:#142a33; border-radius:20px; overflow-wrap:anywhere }
-.help a { color:var(--mint); text-decoration:underline; text-underline-offset:.18em }
-@media(max-width:920px) {
-  .hero,.features { grid-template-columns:1fr; gap:32px }
-  .intro { max-width:100%; padding:0 }
-  .intro p:last-child { max-width:54ch }
-  .hero { padding:36px 0 46px }
-  .features { gap:26px }
-  h1 { font-size:clamp(3rem,10.8vw,4.4rem) }
-  .tag { margin-bottom:14px }
-}
-@media(max-width:540px) {
-  header { padding:15px 0 }
-  .brand { font-size:1.16rem; gap:7px }
-  .brand img { width:34px; height:34px }
-  nav { font-size:.91rem }
-  label { padding:11px 2.6vw; font-size:clamp(.82rem,3.65vw,1rem) }
-  .hero,.help { padding-top:26px }
-  .hero { gap:24px; padding-bottom:34px }
-  .intro p:last-child { font-size:1.07rem }
-  figure img { aspect-ratio:1.35; border-radius:17px }
-  figcaption { min-height:4.8em; padding:14px 0 }
-  .features { padding:32px 0 }
-  .contact { padding:18px }
-}
-@media(min-width:541px) and (max-width:920px) {
-  header { padding:14px 0 }
-  .hero { padding-top:18px; gap:24px }
-  .hero h1 { font-size:clamp(2.4rem,7.4vw,4rem); margin-bottom:12px }
-  .hero br { display:none }
-  .hero em::before { content:" " }
-  figure img { aspect-ratio:1.95 }
-}
-</style>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TellyLens — Free multiview browser for Apple Vision Pro</title>
+<meta name="description" content="Watch multiple websites together on Apple Vision Pro. Try the interactive multiview demo, switch the sound and explore TellyLens cinemas. Free, with no in-app purchases.">
+<meta name="theme-color" content="#080d16">
+<meta name="apple-itunes-app" content="app-id=6847343399">
+<link rel="canonical" href="https://nwilliamsonwalsh.github.io/tellylens-support/">
+<meta property="og:url" content="https://nwilliamsonwalsh.github.io/tellylens-support/">
+<meta property="og:title" content="TellyLens · Watch four. Hear one.">
+<meta property="og:description" content="Free multiview for Apple Vision Pro. Try four screens right here.">
+<meta property="og:image" content="https://nwilliamsonwalsh.github.io/tellylens-support/assets/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="launch.css">
+<script defer src="demo.js"></script>
 </head>
-<body id="top">
-<header>
-  <a class="brand" href="index.html">TellyLens</a>
-  <nav aria-label="Main"><a href="index.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+<body>
+<header class="wrap">
+<a class="brand" href="./"><img src="assets/icon.png" width="49" height="49" alt="">TellyLens</a>
+<nav aria-label="Main"><a href="#film">Film</a><a href="#cinema">Cinema</a><a href="#sites">Sites</a><a href="support.html">Support</a></nav>
+<a class="pill small" href="https://apps.apple.com/app/id6847343399">Get the app <span aria-hidden="true">↗</span></a>
 </header>
-<main class="help">
-<p class="tag">TellyLens support</p>
-<h1>How can we help?</h1>
-<p style="margin-bottom:1.5em;overflow-wrap:anywhere">Email <a style="color:#83f7d6" href="mailto:support@shelfishclipboard.com?subject=TellyLens%20support">support@shelfishclipboard.com</a> for help with TellyLens.</p>
-<details open><summary>How do I choose websites for my region?</summary>
-<p>On first launch, select the sites you want or choose Start empty. The list uses the Region setting on your device. Tap the region to change it or select All sites. To add more later, open the gear menu and select <strong>Choose websites</strong>, or use + on Home for any web address. The suggestions are a starting point. Changing the region does not change which programmes you can watch.</p></details>
-<details><summary>How do I watch two sites together?</summary>
-<p>Choose Multiview on Home, pick two pages and open the group. Tap a screen number to give that player more room and switch the sound. Tap it again to return to the grid. The gear menu includes a Quick tour.</p></details>
-<details><summary>Why can I only hear one screen?</summary>
-<p>Open the mixer and check the sound control for each player. A website can also mute its own video. Try the play and volume controls on the page itself.</p></details>
-<details><summary>How do I sign in with Apple Passwords?</summary>
-<p>Check the website address first. Select the sign-in field, then choose a saved account using the system keyboard. The key button in the site menu helps you focus a field or open AutoFill settings. Some sites ask for your email before showing a password field.</p></details>
-<details><summary>Why won’t a programme play?</summary>
-<p>Try a single screen, sign in on the website and use its own play button. Some services restrict simultaneous streams, protected media or playback in browsers. Check the provider’s help for account, region and subscription requirements.</p></details>
-<details><summary>Can I watch with a friend?</summary>
-<p>For Watch Together, both people need their own access to the same seekable recording. Open it on each device and start SharePlay. The host controls playback. Live broadcasts and some web players are unsupported.</p></details>
-<details><summary>How do I remove my history?</summary>
-<p>In Settings, switch off Recently visited, Continue watching and Reopen windows on launch to remove the data each option saves. Close your screens before clearing website data and site settings. See the <a href="privacy.html">privacy policy</a> for details.</p></details>
-<section class="contact"><h2>Still need help?</h2>
-<p>Email <a style="color:#83f7d6" href="mailto:support@shelfishclipboard.com?subject=TellyLens%20support">support@shelfishclipboard.com</a> or use Tips and feedback in the gear menu to share a message with that address. Include your visionOS version, the website name and what happened. Leave out passwords, private links and account details.</p>
+<main>
+<div class="wrap hero">
+<section>
+<p class="eyebrow">Multiview for Apple Vision Pro</p>
+<h1>Watch four.<br><em>Hear one.</em></h1>
+<p class="intro">Put your favourite websites side by side. Tap a screen number to bring it forward and switch the sound.</p>
+<div class="actions"><a class="pill" href="https://apps.apple.com/app/id6847343399">Get it free on the App Store <span aria-hidden="true">↗</span></a>
+<a class="play" href="#film"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5L19 12 8 19Z" fill="currentColor"/></svg>Watch 15s</a></div>
+<p class="fine">No TellyLens account, subscription or in-app purchases.</p>
 </section>
+<section class="stage" aria-label="Interactive web demo">
+<div class="board">
+<button aria-label="Screen 1, Afterglow" aria-pressed="false"><video preload="none" muted loop playsinline poster="assets/Afterglow.jpg" src="assets/Afterglow.mp4"></video><b>1</b></button>
+<button aria-label="Screen 2, Nightfall" aria-pressed="false"><video preload="none" muted loop playsinline poster="assets/Nightfall.jpg" src="assets/Nightfall.mp4"></video><b>2</b></button>
+<button aria-label="Screen 3, Overdrive" aria-pressed="false"><video preload="none" muted loop playsinline poster="assets/Overdrive.jpg" src="assets/Overdrive.mp4"></video><b>3</b></button>
+<button aria-label="Screen 4, Frequency" aria-pressed="false"><video preload="none" muted loop playsinline poster="assets/Frequency.jpg" src="assets/Frequency.mp4"></video><b>4</b></button>
+</div>
+<div class="bar"><button id="pause" aria-label="Play demo">▶</button><button id="sound" aria-pressed="false">Sound off</button><span role="status">Try a screen</span><button id="grid" aria-label="Return to grid"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" fill="currentColor"/></svg></button></div>
+<noscript>Watch the film below to see the controls in action.</noscript>
+</section>
+</div>
+<div class="wrap">
+<section class="feature" id="film">
+<div><p class="eyebrow">TellyLens in 15 seconds</p><h2>Set up once.<br>Come back on <em>Saturday.</em></h2>
+<p>Keep the match, the stats and a watchalong together. Save the pages, layout and main screen as one view. Reopen them together next weekend.</p></div>
+<div><video aria-label="TellyLens multiview and cinema demonstration with music" playsinline controls preload="none" width="1920" height="1080" poster="assets/focus.jpg" src="assets/TellyLens-15s.mp4"></video>
+<details><summary>Simulator film · transcript</summary><p>Four example videos play together. Screen one fills most of the window. Screen three takes its place and the sound follows. Saved views show three layouts. A film fills the Palace cinema. TellyLens is free for Apple Vision Pro. Music only.</p></details></div>
+</section>
+<section id="cinema">
+<p class="eyebrow">Cinema</p>
+<h2>Where do you want to <em>sit?</em></h2>
+<div class="split">
+<figure><img src="assets/Palace.jpg" width="1920" height="1080" alt="A movie above the red velvet seats of the Palace in Simulator" loading="lazy"><figcaption><strong>The Palace</strong> Choose your seat, adjust the screen and dim the lights.</figcaption></figure>
+<figure><img src="assets/Aurora.jpg" width="1920" height="1080" alt="A movie screen in a fjord under the northern lights in Simulator" loading="lazy"><figcaption><strong>Aurora</strong> Take a film from Files to the water’s edge under the northern lights.</figcaption></figure>
+</div>
+</section>
+<section id="sites" class="split">
+<div><p class="eyebrow">Website compatibility</p><h2>Bring your <em>own sites.</em></h2>
+<p>TellyLens is an independent web browser. You choose your websites and sign in directly with each provider. TellyLens includes no channels or subscriptions.</p>
+<p class="fine">Checked in visionOS Simulator on 14 December 2026. These checks do not establish headset or paid playback support.</p></div>
+<div class="checks"><h3>YouTube + Twitch</h3><p>A public video and a clip played at the same time. Switching the main screen switched the selected audio.</p>
+<h3>BBC iPlayer</h3><p>The sign-in page opened and the email field took focus. Subscriber playback and saved passwords remain unverified.</p>
+<h3>Prime Video + Disney+</h3><p>The landing pages loaded. Protected playback remains unverified.</p>
+<a href="support.html">Troubleshoot playback →</a></div>
+</section>
+<section id="support" class="split">
+<div><p class="eyebrow">App support</p><h2>Need a hand?</h2><a class="pill" href="support.html">Read the guide →</a></div>
+<div><p>Tell us the website, your visionOS version and what happened. Please leave out passwords, private links and account details.</p><a href="mailto:support@shelfishclipboard.com?subject=TellyLens%20support">support@shelfishclipboard.com</a></div>
+</section>
+</div>
 </main>
-<footer><strong>TellyLens</strong><nav aria-label="Footer"><a href="#top">Back to top</a><a href="privacy.html">Privacy policy</a></nav></footer>
-</body>
-</html>
+<footer class="wrap"><span>© 2026 Nathan Williamson-Walsh</span><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="https://apps.apple.com/app/id6847343399">App Store ↗</a></footer>
+</body></html>
